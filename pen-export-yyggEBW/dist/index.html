@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>第五版</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>童心圓 | 兒童性教育整合實踐平台</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 🚀 完美還原螢幕擷取畫面質感的多色有機漸變球體背景層 -->
+    <div class="mesh-bg-container">
+        <div class="mesh-blob blob-top-left"></div>
+        <div class="mesh-blob blob-mid-right"></div>
+        <div class="mesh-blob blob-bottom-right"></div>
+        <div class="mesh-blob blob-bottom-left"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo" onclick="navigateToSection('home')">
+            <img src="https://cdn.phototourl.com/free/2026-06-18-ef348738-091f-49d5-a48f-0965d1718668.png" alt="童心圓" class="logo-img">
+            <span class="brand-english">ChildSphere</span>
+        </div>
+        <div class="nav-links">
+            <a href="javascript:void(0)" id="nav-concept" class="active" onclick="navigateToSection('concept')">品牌理念</a>
+            <a href="javascript:void(0)" id="nav-teaching" onclick="navigateToSection('teaching')">核心教具</a>
+            <a href="javascript:void(0)" id="nav-park" onclick="navigateToSection('park')">烏日園區</a>
+            <a href="javascript:void(0)" id="nav-media" onclick="navigateToSection('media')">影音宣導</a>
+            <a href="javascript:void(0)" id="nav-news" onclick="navigateToSection('news')">社會防護網</a>
+        </div>
+    </nav>
+
+    <div id="view-home-concept" class="spa-view-group">
+        
+        <header class="hero-section">
+            <div class="hero-content">
+                <p class="hero-subtitle">Child Safety & Body Autonomy</p>
+                <h1 class="hero-title">用愛圍繞，畫出孩子安全<br>防護的<span>童心圓</span></h1>
+                <p class="hero-desc">我們將性教育轉化為探索的旅程，從理解身體到勇敢拒絕，為孩子打造一座安心成長的防護場域。</p>
+                <button class="btn-explore" onclick="navigateToSection('teaching')">探索核心教具</button>
+            </div>
+
+            <div class="hero-mascot-side">
+                <img src="https://cdn.phototourl.com/free/2026-06-18-b92108f1-4563-4aaa-9d1e-83f5a1203a37.png" alt="童心圓吉祥物" class="hero-mascot-main-img">
+            </div>
+        </header>
+
+        <section id="concept" class="section-container">
+            <div class="section-header">
+                <span class="num">01 /</span>
+                <h2>品牌理念 <span>Concept</span></h2>
+                <p>和孩子同心，愛意中展開的話題</p>
+            </div>
+
+            <div class="brand-story-wrapper">
+                <div class="brand-logo-container">
+                    <img src="https://cdn.phototourl.com/free/2026-06-18-d3c0f487-b41c-4d43-9ce2-c745023de5bf.png" alt="童心圓標準字" class="brand-logotype-img">
+                </div>
+                <div class="brand-description-text">
+                    <h3>關於「童心圓 CHILD Sphere」</h3>
+                    <p>我們相信，兒童性教育不該是沉重或避而不談的禁忌，而是一場充滿愛意與溫慢的探索旅程。透過「童心圓」的整合設計，我們將抽象的身體自主權與空間防護概念，轉化為孩子能直覺觸摸的感官教具、能親身體驗的公共公園場域。由內而外，層層擴散，在社會、社區與家庭之間，為孩子畫出最安心的成長防護網。</p>
+                </div>
+            </div>
+
+            <div class="concept-grid">
+                <div class="circle-interactive-container">
+                    <div class="interactive-circle" id="circle-outer" onclick="switchConcept('outer')">
+                        <div class="interactive-circle" id="circle-middle" onclick="switchConcept('middle'); event.stopPropagation();">
+                            <div class="interactive-circle" id="circle-inner" onclick="switchConcept('inner'); event.stopPropagation();">
+                                <span class="circle-core-text">童心圓</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="hint-text">💡 點擊不同圈層查看童心圓理念</p>
+                </div>
+
+                <div class="concept-content-display" id="concept-display-box">
+                    <h3 id="concept-title">核心圈：身體的探索與理解</h3>
+                    <p id="concept-text">引導孩子以正向、健康的態度認識自己的身體器官，建立最初步的身體自主權意識，知道每個人都是獨一無二且值得被尊重的。</p>
+                    
+                    <div class="concept-detail">
+                        <div class="detail-text">
+                            <h3>核心價值與願景</h3>
+                            <p>透過精緻教具，我們將抽象的身體邊界轉化為具體的操作。層層守護不只是口號，而是透過實體空間與數位媒介的結合，打造全方位防禦。</p>
+                        </div>
+                        <div class="detail-gallery">
+                            <div class="gallery-item">
+                                <img src="https://i.postimg.cc/L5CKJKVY/ying-mu-xie-qu-hua-mian-2026-06-03-135212.png" alt="教具情境">
+                                <div class="img-caption">情境模擬展示</div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://i.postimg.cc/qv2bYHCg/ying-mu-xie-qu-hua-mian-2026-06-03-135652.png" alt="公園景觀">
+                                <div class="img-caption">場域規劃意象</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="concept-badge" id="concept-badge">核心教育</div>
+                </div>
+            </div>
+
+            <div class="mascot-intro-wrapper">
+                <div class="mascot-image-box">
+                    <img src="https://cdn.phototourl.com/free/2026-06-18-631f4c38-c609-41ea-8d6e-68cc4627d10a.png" alt="吉祥物小刺蝟" class="mascot-img-file">
+                </div>
+                <div class="mascot-text-box">
+                    <div class="mascot-tag">兒童守護者</div>
+                    <h3>小刺蝟寶寶</h3>
+                    <p>小刺蝟是「童心圓」的品牌核心靈魂。刺蝟天生擁有保護自己的「刺」，就像每個人與生俱來的「身體邊界」；但同時，牠也擁有柔軟的肚皮與一顆溫柔、愛笑的心。牠手裡緊緊抱著明亮的花朵，告訴每一個孩子：學會展開防護罩保護自己，並不代表拒絕世界；而是為了讓自己能在滿滿的愛意中，更勇敢、更安心地長大。</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="view-teaching-aid" class="spa-view-group" style="display: none;">
+        <section class="section-container">
+            <div class="section-header">
+                <span class="num">02 /</span>
+                <h2>性教育感官教具 <span>Teaching Aid</span></h2>
+                <p>將抽象的身體邊界轉化為可觸摸、可操作的立體美學教具。</p>
+            </div>
+
+            <div class="product-premium-layout">
+                <div class="product-gallery-panel">
+                    <div class="product-main-card">
+                        <img src="https://i.postimg.cc/L5CKJKVY/ying-mu-xie-qu-hua-mian-2026-06-03-135212.png" alt="核心教具主視覺" class="product-kv-img" id="main-product-viewport">
+                        <div class="product-kv-caption">［ 點選下方配件圖卡，可放大查看細節規格說明 ］</div>
+                    </div>
+                    
+                    <div class="product-thumbnails-grid">
+                        <div class="thumb-card" onclick="openAccessoryModal('觸覺邊界晶片', '此配件運用 FSC 認證在地木材打造，表面特殊塗層形成粗糙與平滑的高對比觸感。孩童操作時能經由末梢神經直覺建立「安全邊界」的具體認知。', 'https://images.unsplash.com/photo-1587654780291-39c9404d746b?q=80&w=500&auto=format&fit=crop')">
+                            <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?q=80&w=500&auto=format&fit=crop" alt="配件1">
+                            <span>邊界晶片</span>
+                        </div>
+                        <div class="thumb-card" onclick="openAccessoryModal('磁吸式場景基座', '採用隱量式安全強磁磁吸設計，底座內嵌高透光玻璃彩色圓圈。孩子可隨心抽換 12 種日常場景卡，在扮演遊玩中模擬真實應對動線。', 'https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=500&auto=format&fit=crop')">
+                            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=500&auto=format&fit=crop" alt="配件2">
+                            <span>磁吸基座</span>
+                        </div>
+                        <div class="thumb-card" onclick="openAccessoryModal('情境字卡防護套', '防潑水不反光的溫潤霧面防護字卡。內含專業發展心理師編纂的 12 種日常灰色情境提問（如：長輩強行擁抱、陌生虛寶引誘），引導親子健康對話。', 'https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?q=80&w=500&auto=format&fit=crop')">
+                            <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?q=80&w=500&auto=format&fit=crop" alt="配件3">
+                            <span>情境字卡</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-info-panel">
+                    <div class="product-tag-category">Highly Recommended For Parents</div>
+                    <h3 class="product-main-title">「我與我的防護罩」<br>兒童感官積木整合系統</h3>
+                    <p class="product-subtitle">和孩子同心 · 讓性教育成為餐桌上最自然溫馨的話題</p>
+                    <p class="product-main-intro">這不是一套冰冷的常規教材，而是專為家庭打造的「美學對話橋樑」。我們誠摯向所有注重孩子自我保護能力的家長推薦這款整合教具：它能幫你用最溫和、不尷尬的說故事方式，陪孩子演練日常灰色情境，全面培植勇敢說「不」的行為自主權。</p>
+                    
+                    <div class="product-spec-grid">
+                        <div class="spec-card">
+                            <div class="spec-icon">✦</div>
+                            <h4>感官具象轉譯</h4>
+                            <p>將生硬的身體界線概念物理化，觸摸得到的防護罩讓幼童在口欲與探索期也能直覺理解。</p>
+                        </div>
+                        <div class="spec-card">
+                            <div class="spec-icon">✦</div>
+                            <h4>避免二次創傷</h4>
+                            <p>與兒童心理學家聯合開發，全站圖案與色彩經過非刺激性色彩臨床驗證，受創兒童操作亦全然安心。</p>
+                        </div>
+                    </div>
+
+                    <div class="product-action-buttons">
+                        <button class="btn-product-primary" onclick="openModal('product-modal')">立即了解專案預購與開發規格</button>
+                        <button class="btn-product-secondary" onclick="openTeachingAidVideo()">觀看教具專屬操作示範</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="view-park-base" class="spa-view-group" style="display: none;">
+        <section class="section-container">
+            <div class="section-header">
+                <span class="num">03 /</span>
+                <h2>實體基地：烏日九九公園 <span>Physical Space</span></h2>
+                <p>網頁空間的實體延伸，落實防護理念於全區公共美學場域規劃中。</p>
+            </div>
+
+            <div class="park-grid">
+                <div class="park-info">
+                    <div class="park-dynamic-text-block">
+                        <h3 id="park-display-title">全區規劃與虛實整合場域</h3>
+                        <p id="park-display-desc">我們將「同心圓」防護概念全面具象化地落實於台中烏日九九公園. 此基地是一座整合了教育、諮商、衛教、戶外探索與社區共融的多功能現代防護美學建築。點選右側節點，查看相對應區域配置：</p>
+                    </div>
+                    
+                    <div class="park-nodes-list">
+                        <div class="park-node active" id="pnode-0" onclick="switchParkZone(0)"><strong>✦ 全區環境總覽藍圖</strong></div>
+                        <div class="park-node" id="pnode-1" onclick="switchParkZone(1)"><strong>01. 教具體驗區</strong></div>
+                        <div class="park-node" id="pnode-2" onclick="switchParkZone(2)"><strong>02. 遊樂基地</strong></div>
+                        <div class="park-node" id="pnode-3" onclick="switchParkZone(4)"><strong>03. 諮詢室</strong></div>
+                        <div class="park-node" id="pnode-4" onclick="switchParkZone(5)"><strong>04. 講座空間</strong></div>
+                        <div class="park-node" id="pnode-5" onclick="switchParkZone(6)"><strong>05. 戶外環境</strong></div>
+                    </div>
+                </div>
+                
+                <div class="park-map-wrapper">
+                    <div class="map-placeholder" id="park-media-viewport">
+                        <div class="park-gallery-view" id="park-gallery-overview">
+                            <div class="gallery-main-frame">
+                                <img src="https://i.postimg.cc/qv2bYHCg/ying-mu-xie-qu-hua-mian-2026-06-03-135652.png" alt="建築全區域平面圖">
+                                <div class="frame-tag">全區總平面藍圖</div>
+                            </div>
+                            <div class="gallery-sub-row">
+                                <div class="gallery-sub-frame">
+                                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=500&auto=format&fit=crop" alt="全區外觀渲染意象一">
+                                    <div class="frame-tag">建築外觀渲染 A</div>
+                                </div>
+                                <div class="gallery-sub-frame">
+                                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=500&auto=format&fit=crop" alt="全區外觀渲染意象二">
+                                    <div class="frame-tag">景關生態渲染 B</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="park-single-view" id="park-gallery-detail" style="display: none;">
+                            <img src="" alt="機能空間詳細相片" id="park-detail-img">
+                        </div>
+
+                        <div class="map-overlay" id="map-overlay-text">
+                            📍 當前查看［全區環境總覽藍圖］— 包含戶外環境、主體防護建築與各機能教學室之整合空間規劃。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="view-media-center" class="spa-view-group" style="display: none;">
+        <section class="section-container">
+            <div class="section-header">
+                <span class="num">04 /</span>
+                <h2>數位影音工坊 <span>Media Studio</span></h2>
+                <p>透過動畫與互動故事，用最貼近兒童的語言傳遞關鍵知識。</p>
+            </div>
+
+            <div class="video-main-container">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="性教育倡導影片" class="main-video" allowfullscreen></iframe>
+                </div>
+                <div class="video-playlist">
+                    <div class="playlist-item active" onclick="changeVideo(this, '核心課程：我的身體我作主')">
+                        <h4>第一集：我的身體我作主</h4>
+                        <p>時長: 03:45 | 對象: 4-7歲幼童</p>
+                    </div>
+                    <div class="playlist-item" onclick="changeVideo(this, '中圈課程：如何辨識危險情境')">
+                        <h4>第二集：警報嘟嘟響！辨識危險場景</h4>
+                        <p>時長: 05:12 | 對象: 7-10歲兒童</p>
+                    </div>
+                    <div class="playlist-item" onclick="changeVideo(this, '外圈課程：尋求幫助的超級基地')">
+                        <h4>第三集：當秘密變成重量：勇敢說出來</h4>
+                        <p>時長: 04:30 | 對象: 全年齡與家長</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="view-news-defense" class="spa-view-group" style="display: none;">
+        <section class="section-container">
+            <div class="section-header">
+                <span class="num">05 /</span>
+                <h2>社會防護網：阻絕數位剝削 <span>Crisis & Awareness</span></h2>
+                <p>直面社會痛點，提供家長與教育者銳利的實時資訊與防禦指引。</p>
+            </div>
+
+            <div class="news-masonry">
+                <div class="news-card highlight">
+                    <div class="tag alert">重要宣導</div>
+                    <h3>警惕數位網路釣魚：新型態兒童性剝削手法</h3>
+                    <p>近期網路遊戲中出現大量以「免費虛寶」誘騙孩童提供私密照片之案例. 防範重於治療，網頁與教具將同步收錄此模擬情境。</p>
+                    <span class="date">2026.05.20</span>
+                </div>
+                <div class="news-card">
+                    <div class="tag legal">法律科普</div>
+                    <h3>戀童癖與兒童性侵犯的心理防線與社區通報機制</h3>
+                    <p>了解加害者的行為模式（Grooming 建立關係機制），能幫助師長在異常現象发生初期即切斷接觸線索. 烏日基地亦將定期舉辦師長工作坊。</p>
+                    <span class="date">2026.04.15</span>
+                </div>
+                <div class="news-card">
+                    <div class="tag tool">實用工具</div>
+                    <h3>身體紅綠燈：家長專用情境對話圖卡下載</h3>
+                    <p>我們準備了 20 款可列印的日常身體邊界對話圖卡，歡迎幼兒園與家庭自由下載使用，深化餐桌上的性教育。</p>
+                    <a href="#" class="download-link">點此下載 (PDF)</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="site-footer">
+        <p>© 2026 童心圓 - 兒童安全與性教育整合設計專案. 聯絡方式 samiralee41@gmail.com</p>
+        <p>國立雲林科技大學 創意生活設計系 大三主軸課第五組</p>
+    </footer>
+
+    <div class="modal-overlay" id="product-modal">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal('product-modal')">&times;</span>
+            <h3>童心圓教具詳細開發規格與設計初衷</h3>
+            <hr>
+            <p><strong>1. 材料永續性：</strong>全數採用 FSC 認證木材與無毒植物染料，確保絕對安全。</p>
+            <p><strong>2. 認知心理學基礎：</strong>與發展心理學家共同開發，確保視覺圖示不會對受創兒童造成二次刺激。</p>
+            <p><strong>3. 數據回饋（未來展望）：</strong>教具基座預留物聯網晶片槽，未來可透過藍牙連動讓師長了解孩子操作盲點。</p>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="accessory-modal">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal('accessory-modal')">&times;</span>
+            <h3 id="acc-modal-title">配件細節放大</h3>
+            <hr>
+            <div class="acc-modal-body">
+                <img src="" alt="配件放大圖" id="acc-modal-img" class="acc-zoom-img">
+                <p id="acc-modal-desc" class="acc-zoom-desc">配件說明細節內容...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="teaching-video-modal">
+        <div class="modal-box video-modal-box">
+            <span class="close-btn" onclick="closeModal('teaching-video-modal')">&times;</span>
+            <h3>「我與我的防護罩」教具操作示範短片</h3>
+            <hr>
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="教具操作示範影片" class="main-video" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
